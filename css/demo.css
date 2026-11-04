@@ -1,0 +1,97 @@
+
+/* General Demo Style */
+body{
+	background-image: url(../images/bg.jpg);
+	background-size: cover;
+	
+	font-family: 'Josefin Slab', Arial, sans-serif;
+	font-size: 15px;
+	padding: 10px 150px;
+}
+
+a{
+	color: #fff;
+	text-decoration: none;
+}
+
+h3{
+	margin:0px;
+	padding:20px;
+    text-align:left;
+	color: #92a5de;
+	text-align: center;
+	font: bold 40px Sans-Serif;
+}
+
+
+/* Header Style */
+.mainHeader nav , .mainFooter{
+	height: 45px;
+	width: 1110px;
+	background-color: rgb(134, 131, 131);
+	margin-top: 20px;
+}
+.mainHeader nav ul {
+	display: flex;
+}
+.mainHeader nav ul li{
+	list-style: none;
+	padding: 15px;
+	margin-left: 50px;
+}
+.mainHeader nav ul li:hover{
+	background-color: rgb(235, 63, 63);
+}
+
+/*topContent style*/
+.topContent,.bottomContent{
+	height: 150px;
+	width: 750px;
+	border: 1px solid black;
+	margin-top: 10px;
+	padding: 30px;
+	background-color: white;
+}
+.post-info{
+	color: #c4c4c6;
+}
+
+.topContent header a{
+	color: rgb(252, 55, 55);
+}
+/*Bottom  Content*/
+.bottomContent header a{
+	color: rgb(252, 55, 55);
+}
+.bottomContent{
+	padding-top: 10px;
+}
+
+/*footer styling*/
+.mainFooter a {
+	color: rgb(235, 63, 63);
+}
+.mainFooter p{
+	padding-top: 10px;
+	text-align: center;
+}
+/*side styling*/
+.top-sidebar{
+	margin-left: 840px;
+	border: 1px solid black;
+	height: 120px;
+	width: 260px;
+	margin-top: -410px;
+	padding-left: 5px;
+	background-color: white;
+}
+.middle-sidebar , .bottom-sidebar {
+	margin-left: 840px;
+	padding-left: 5px;
+	height:120px ;
+	width: 260px;
+	border: 1px solid black;
+	margin-top: 20px;
+	background-color: white;
+}
+
