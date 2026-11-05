@@ -1,0 +1,25 @@
+.container{
+    height: 70%;
+    width: 80%;
+    margin:190px;
+}
+
+.container .left-container{
+    width: 50%;
+    height: auto;
+}
+
+.container .left-container img{
+    width: 100%;
+    height: auto;
+}
+
+.container .right-container{
+    margin-top: -32%;
+    margin-left: 50%;
+    width:50%;
+    height: auto;
+    padding: 10px;
+    padding-left: 30px;
+    margin-bottom: 20px;
+}

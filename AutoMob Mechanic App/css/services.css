@@ -1,0 +1,29 @@
+.service-content .heading{
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 40px;
+    padding: 5px;
+}
+.service-info{
+    text-align: center;
+}
+.services .card{
+    width: 250px;
+    height: 270px;
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 10px;
+    background-color: #e2e1e1;
+}
+.services .card:hover{
+    box-shadow: 0px 0px 10px 2px #c5c4c4;
+}
+    
+.services .card h3,.services .card p{
+    text-align: center;
+}
+.services{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}

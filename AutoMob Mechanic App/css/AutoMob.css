@@ -1,0 +1,153 @@
+body{
+    font-family: 'AutoMob';
+}
+
+/* navbar style*/
+.nav-links ul li a{
+    text-decoration: none;
+    padding: 15px;
+    color: white;
+    gap: 10px;
+}
+.nav-links ul{
+    list-style: none;
+    display: flex;
+}
+.nav-bar{
+    display: flex;
+    background-color: rgb(4, 103, 103);
+    height: 50px;
+}
+.nav-bar a:hover{
+    background-color: red;
+}
+.nav-brand a{
+    margin-top: -20px;
+    color: white;
+    margin-right: 510px;
+    margin-left: 30px;
+    text-decoration: none;
+    padding: 15px;
+}
+
+/*top content style*/
+.top-content button a{
+    text-decoration: none;
+    color: white;
+}
+.top-content{
+    color: white;
+    text-align: center;
+    margin-top: -35%;
+    margin-bottom: 20%;
+    position: relative;
+}
+.top-content button{
+    background-color: red;
+    border: none;
+    padding: 10px;
+}
+.top-content h5{
+    word-spacing: 3px;
+}
+/*slide show*/
+.slider {
+            width: 100vw;
+            height: 90vh;
+            overflow: hidden;
+        }
+
+.slides {
+            display: flex;
+            width: 300vw;
+            animation: slide 15s infinite forwards;
+        }
+
+.slides img {
+            width: 100vw;
+            height: 90vh;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        @keyframes slide {
+
+            /* Image 1 */
+            0% {
+                transform: translateX(0);
+            }
+
+            30% {
+                transform: translateX(0);
+            }
+
+            /* Move to Image 2 */
+            33.33% {
+                transform: translateX(-100vw);
+            }
+
+            /* Image 2 stays for 5 seconds */
+            63.33% {
+                transform: translateX(-100vw);
+            }
+
+            /* Move to Image 3 */
+            66.66% {
+                transform: translateX(-200vw);
+            }
+
+            /* Image 3 stays for 5 seconds */
+            96.66% {
+                transform: translateX(-200vw);
+            }
+
+            /* Back to Image 1 */
+            100% {
+                transform: translateX(0);
+            }
+        }
+/*bottom-content style*/
+@font-face{
+    font-family: 'AutoMob';
+    src:url(../Fonts/Montserrat-Medium.ttf);
+}
+.info p{
+    font-family: 'AutoMob';
+    text-align: center;
+}
+.right-content{
+    font-family: 'AutoMob';
+    height: 90%;
+    width: 40%;
+    margin-left: 48%;
+    margin-top: -29%;
+    padding: 1%;
+}
+.right-content input{
+    width: 40%;
+    height: 35px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 30%;
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(255, 115, 0);
+    border: none;
+}
+.bottom-content img {
+    height: 400px;
+    width: 35%;
+    margin-left: 12%;
+} 
+.bottom-content{
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+/*Footer style*/
+footer{
+    position: relative;
+    background-color: rgb(4, 103, 103);
+    text-align: center;
+    padding: 2px;
+    color: white;
+}

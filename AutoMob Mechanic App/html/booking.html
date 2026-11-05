@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMob-Mechanic App</title>
+    <link rel="stylesheet" href="../css/AutoMob.css">
+    <link rel="stylesheet" href="../css/booking.css">
+</head>
+<body>
+    <header>
+        <div class="nav-bar">
+            <div class="nav-brand">
+                <h3>AutoMob-Mechanic App</h3>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="mailto:contact@automob.com">contact@automob.com</a></li>
+                    <li><a>+91&nbsp;9999999999&nbsp;</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <div class="frm">
+        <div class="form-heading">
+            <h1>Book <span style="color:red">Your</span> Service</h1>
+        </div>
+        <div class="form-left">
+            <form action="../html/booking-success.html" method="GET" class="booking-form">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="John Daub"  pattern="[A-Za-z]+ [A-Za-z]+" title="Enter first name and last name separated by a space. Use alphabets only." required><br>
+
+                <label for="email">Email Id:</label><br>
+                <input type="email" id="email" name="email" placeholder="john.yahoo@example.com" required><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <div>
+                    <select name="country_code" id="country_code" required>
+                        <option value="+91">+91</option>
+                        <option value="+61">+61</option>
+                        <option value="+213">+213</option>
+                        <option value="+244">+244</option>
+                        <!-- Add more country codes as needed -->
+                    </select>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter exactly 10 digits." required><br>
+                </div>
+
+                <label for="service">Select Service:</label><br>
+                <div class="service-options">
+                <select id="service" name="service" required>
+                    <option value="" disabled selected>--Select Service--</option>
+                    <option value="preventive_maintenance">Preventive Maintenance Service</option>
+                    <option value="body_repair">Body Repair Service</option>
+                    <option value="car_care">Car Care Service</option>
+                    <!-- Add more services as needed -->
+                </select><br>
+                </div>
+
+                <label for="car_make">Car Make:</label><br>
+                <input type="text" id="car_make" name="car_make" list="car_makes" placeholder="Suzuki, Toyota...." required>
+                    <datalist id="car_makes">
+                        <option value="toyota">Toyota</option>
+                        <option value="honda">Honda</option>
+                        <option value="ford">Ford</option>
+                        <option value="mahindra">Mahindra</option>
+                        <option value="hyundai">Hyundai</option>
+                        <option value="nissan">Nissan</option>
+                        <!-- Add more car makes as needed -->
+                    </datalist><br>
+
+                <label for="car_model">Car Model:</label><br>
+                <input type="text" id="car_model" name="car_model" placeholder="Alto, Innovo..." required><br>
+
+                <label for="fuel_type">Fuel Type:</label><br>
+                <div class="fuel-options">
+                    <input type="radio" id="petrol" name="fuel_type" value="petrol" required>
+                    <label for="petrol">Petrol</label>
+                    <input type="radio" id="diesel" name="fuel_type" value="diesel">
+                    <label for="diesel">Diesel</label>
+                    <input type="radio" id="lpg" name="fuel_type" value="lpg">
+                    <label for="lpg">LPG</label>
+                    <input type="radio" id="other" name="fuel_type" value="other">
+                    <label for="other">Other</label><br>
+                </div>
+
+                <label for="kilometers_ran">Kilometers Ran:</label><br>
+                <input type="number" id="kilometers_ran" name="kilometers_ran" placeholder="..km" min="1" required>
+
+                <button type="submit">Schedule your Appointment</button>
+            </form>
+        </div>
+        <div class="form-right">
+            <img src="../images/booking.jpg" alt="Booking image">
+        </div>
+    </div>
+    <footer>
+        <p>Copyright &copy; 2020 AutoMob Mechanic. All Rights Reserved.</p>
+    </footer>
+
+    
+</body>
+</html>

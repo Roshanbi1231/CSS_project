@@ -1,0 +1,99 @@
+
+/* Form heading */ 
+.frm .form-heading { 
+    text-align: center; 
+    text-decoration: underline; 
+    text-decoration-color: rgb(4, 103, 103); 
+    margin-bottom: 10px; 
+}
+
+/* Main form section */ 
+.frm { 
+    width: 100%; 
+    padding: 20px 60px; 
+    box-sizing: border-box; 
+}
+
+/* Left-side form container */ 
+.form-left { 
+    width: 50%;  
+    box-sizing: border-box; 
+    padding-left: 60px; 
+    margin-bottom: 20px;
+}
+
+/* Form width */ 
+.booking-form { 
+    width: 100%;
+}
+
+.booking-form label{
+    display: inline-block;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.booking-form input:not([type="radio"]) , .booking-form select{
+    width: 100%;
+    height: 32px;
+    padding: 6px 8px;
+    margin-bottom: 10px;
+    border: 1px solid #d5dbe0;
+    border-radius: 3px;
+    box-sizing: border-box;
+    font-size: 13px;
+    background-color: white;
+}
+
+.booking-form #country_code{
+    width: 20%;
+}
+.booking-form #phone{
+    width: 79%;
+}
+
+.booking-form .fuel-options{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.booking-form .fuel-options input[type="radio"]{
+    margin: 0;
+}
+
+.booking-form .fuel-options label{
+    margin: 0 3px 0 0;
+}
+
+.booking-form button{
+    color: white;
+    background-color: crimson;
+    border-radius: 5px;
+    padding: 10px 40px;
+    margin-top: 20px;
+}
+.frm .form-right{
+    width: 55%;
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    margin-top: -600px;
+}
+.frm .form-right img{
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    padding-left: 80px;
+    margin: 0;
+    border: none;
+    object-fit: contain;
+}
+.frm::after {
+    content: "";
+    display: table;
+    clear: both;
+}
