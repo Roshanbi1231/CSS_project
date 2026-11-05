@@ -1,0 +1,53 @@
+body{
+  background-image: url(../images/bg.jpg);
+  background-size: cover;
+}
+h1{
+  color: rgb(100, 153, 250);
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 3px 3px 5px rgb(100, 153, 250);
+}
+
+.bmenu {
+  padding: 50px 0px;
+  margin-left: 450px;
+  margin-top: 150px;
+  position: relative;
+  background: rgba(20, 0, 0, 0.7);
+  width: 500px;
+  height: 300px;
+
+}
+.bmenu ul{
+  list-style: none;
+}
+.bmenu:hover {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.bmenu li {
+  font-size: 40px;
+  display: block;
+  line-height: 66px;
+  transition: ease 1s;
+}
+.bmenu li a {
+  color: white;
+  white-space: nowrap;
+  color: transparent;
+  display: block;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 0px 0px 3px #fff;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+.bmenu li a:hover{
+  color: white;
+}
+.bmenu li:hover{
+  background-color: rgb(255, 255, 255,0.4);
+  border-radius: 5px;
+}
+
